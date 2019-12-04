@@ -1,7 +1,7 @@
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
+* [ ] Mercury
+- [ ] Venus
+- [ ] Earth (Orbit/Moon)
+- [ ] Mars
 - [ ] Jupiter
 - [ ] Saturn
 - [ ] Uranus
